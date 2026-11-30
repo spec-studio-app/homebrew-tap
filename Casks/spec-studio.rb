@@ -1,6 +1,6 @@
 cask "spec-studio" do
-  version "0.7.0"
-  sha256 "dbd5f40485cbbe17b43854f64554404106cbd760baa6b356ec3335b1fd310c5e"
+  version "0.8.0"
+  sha256 "4ccfdbf88747c6dfdfea064c04e8439ae3da2cc52c491cb251a287f8c50e6535"
 
   url "https://github.com/spec-studio-app/site/releases/download/v#{version}/Spec-Studio-#{version}.dmg"
   name "Spec Studio"
